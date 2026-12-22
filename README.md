@@ -23,7 +23,7 @@ I enjoy working across the frontend and backend, turning ideas into functional a
 ### 📫 Connect With Me
 
 - **GitHub:** [@CODA29](https://github.com/CODA29)
-- **LinkedIn:** [in/dagmawi-megra](linkedin.com/in/dagmawi-megra)
+- **LinkedIn:** [dagmawi-megra](https://www.linkedin.com/in/dagmawi-megra/)
 
 ---
 
