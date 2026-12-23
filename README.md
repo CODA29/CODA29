@@ -3,7 +3,6 @@
 ### Web Developer | Full-Stack Development
 
 I'm a Web Development graduate from Bellevue University with an interest in building practical, user-focused web applications.
-
 I enjoy working across the frontend and backend, turning ideas into functional applications and continuously improving my development skills.
 
 ### 🛠️ Technologies & Tools
